@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b46">
+  <title>ETHBAAT | اثبات‌کار</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: #f1f5f9;
+      color: #172b43;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 410px;
+      background: white;
+      border-radius: 20px;
+      padding: 30px 24px;
+      box-shadow: 0 12px 35px #102b4615;
+    }
+    .logo {
+      width: 65px;
+      height: 65px;
+      border-radius: 18px;
+      background: #e6f3ff;
+      color: #1676b8;
+      display: grid;
+      place-items: center;
+      font-size: 34px;
+      font-weight: bold;
+      margin: 0 auto 15px;
+    }
+    h1 { text-align: center; margin: 8px 0; font-size: 25px; }
+    .subtitle {
+      text-align: center;
+      color: #718096;
+      font-size: 13px;
+      margin-bottom: 28px;
+    }
+    label { display: block; margin: 16px 0 8px; font-size: 14px; }
+    input {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #d6e0e9;
+      border-radius: 10px;
+      font-size: 15px;
+      outline: none;
+    }
+    input:focus { border-color: #1676b8; }
+    button {
+      width: 100%;
+      padding: 15px;
+      margin-top: 23px;
+      border: 0;
+      border-radius: 10px;
+      background: #1676b8;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+    }
+    #message {
+      text-align: center;
+      color: #1676b8;
+      font-size: 13px;
+      margin-top: 15px;
+    }
+    footer {
+      text-align: center;
+      color: #8995a3;
+      font-size: 11px;
+      margin-top: 25px;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="logo">ا</div>
+    <h1>ETHBAAT</h1>
+    <div class="subtitle">سامانه هوشمند اثبات انجام کار و بازرسی میدانی</div>
+
+    <form id="loginForm">
+      <label for="username">نام کاربری</label>
+      <input id="username" type="text"
+        placeholder="نام کاربری خود را وارد کنید" required>
+
+      <label for="password">رمز عبور</label>
+      <input id="password" type="password"
+        placeholder="رمز عبور خود را وارد کنید" required>
+
+      <button type="submit">ورود به سامانه</button>
+    </form>
+
+    <div id="message"></div>
+    <footer>هر کاری باید قابل اثبات باشد</footer>
+  </main>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.getElementById("message").textContent =
+        "صفحه ورود آزمایشی است؛ اتصال حساب‌ها در مرحله بعد انجام می‌شود.";
+    });
+  </script>
+</body>
+</html>
